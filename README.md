@@ -1,0 +1,1 @@
+# financial-analysis-ratio-homework-ThanaWisut-6720313010-
